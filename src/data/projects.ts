@@ -41,15 +41,25 @@ export const projects = [
     cas: [
       {
         id: 1,
-        challenge: "I am challenged with",
-        solution: "This is my solution",
+        challenge: "Implementing dark/light mode consistently",
+        solution:
+          "Used Zustand and reusable components to manage and apply theme states across the website.",
       },
       {
         id: 2,
-        challenge: "I am challenged with",
-        solution: "This is my solution",
+        challenge: "Maintaining form validation",
+        solution:
+          "Used React Hook Form and Zod to create structured and reliable form validation.",
+      },
+      {
+        id: 3,
+        challenge: "Managing multiple pages and navigation",
+        solution:
+          "Used React Router to organize routes and provide smooth navigation.",
       },
     ],
+    outcome:
+      "Developed a responsive personal portfolio that effectively showcases my skills, experience, projects, and contact information through a modern and interactive interface.",
   },
   {
     id: 2,
@@ -78,15 +88,24 @@ export const projects = [
     cas: [
       {
         id: 1,
-        challenge: "I am challenged with",
-        solution: "This is my solution",
+        challenge: "Designing the interface from a Figma prototype",
+        solution:
+          "Translated the design into reusable React components while maintaining consistency.",
       },
       {
         id: 2,
-        challenge: "I am challenged with",
-        solution: "This is my solution",
+        challenge: "Validating the reservation form",
+        solution:
+          "Used Formik and Yup/Zod to handle form state and validation.",
+      },
+      {
+        id: 3,
+        challenge: "Managing application state",
+        solution: "Used Redux to organize and manage shared application data.",
       },
     ],
+    outcome:
+      "Developed a functional restaurant website that demonstrates responsive UI design, routing, form handling, and state management using modern React development practices.",
   },
   {
     id: 3,
@@ -112,15 +131,24 @@ export const projects = [
     cas: [
       {
         id: 1,
-        challenge: "I am challenged with",
-        solution: "This is my solution",
+        challenge: "Accurately detecting hand movements",
+        solution:
+          "Used MediaPipe to extract consistent 21-point hand landmarks.",
       },
       {
         id: 2,
-        challenge: "I am challenged with",
-        solution: "This is my solution",
+        challenge: "Recognizing gestures across different movements",
+        solution: "Used LSTM to analyze sequences of hand landmarks over time.",
+      },
+      {
+        id: 3,
+        challenge: "Integrating real-time detection",
+        solution:
+          "Combined OpenCV, MediaPipe, and TensorFlow into a desktop GUI for real-time gesture recognition.",
       },
     ],
+    outcome:
+      "Developed a computer vision-based Filipino Sign Language translator capable of detecting hand landmarks and classifying gestures to provide accessible communication assistance.",
   },
   {
     id: 4,
@@ -138,15 +166,25 @@ export const projects = [
     cas: [
       {
         id: 1,
-        challenge: "I am challenged with",
-        solution: "This is my solution",
+        challenge: "Automating complex calculations",
+        solution:
+          "Developed Excel VBA functions to automatically process assessment scores.",
       },
       {
         id: 2,
-        challenge: "I am challenged with",
-        solution: "This is my solution",
+        challenge: "Handling multiple student records",
+        solution:
+          "Structured the workbook to efficiently process and organize student data.",
+      },
+      {
+        id: 3,
+        challenge: "Reducing manual errors",
+        solution:
+          "Added automated calculations and standardized input processes.",
       },
     ],
+    outcome:
+      "Automated the calculation and classification process of students' reading inventory, reducing manual computation and making assessment results faster and more consistent for teachers.",
   },
   {
     id: 5,
@@ -164,15 +202,25 @@ export const projects = [
     cas: [
       {
         id: 1,
-        challenge: "I am challenged with",
-        solution: "This is my solution",
+        challenge: "Implementing complex mathematical operations",
+        solution:
+          "Developed and tested individual mathematical functions before integrating them.",
       },
       {
         id: 2,
-        challenge: "I am challenged with",
-        solution: "This is my solution",
+        challenge: "Handling different user inputs",
+        solution:
+          "Added input validation and error handling to prevent invalid calculations.",
+      },
+      {
+        id: 3,
+        challenge: "Creating an intuitive interface",
+        solution:
+          "Organized mathematical functions into a structured GUI for easier navigation.",
       },
     ],
+    outcome:
+      "Developed an advanced MATLAB calculator capable of performing complex mathematical operations through a user-friendly application interface.",
   },
   {
     id: 6,
@@ -190,15 +238,25 @@ export const projects = [
     cas: [
       {
         id: 1,
-        challenge: "I am challenged with",
-        solution: "This is my solution",
+        challenge: "Calculating statistical values accurately",
+        solution:
+          "Implemented automated formulas for frequency, class intervals, and related statistics.",
       },
       {
         id: 2,
-        challenge: "I am challenged with",
-        solution: "This is my solution",
+        challenge: "Generating graphs dynamically",
+        solution:
+          "Connected processed data to MATLAB's plotting functions to automatically visualize results.",
+      },
+      {
+        id: 3,
+        challenge: "Designing a functional GUI",
+        solution:
+          "Organized controls and outputs into a clear interface for easier data analysis.",
       },
     ],
+    outcome:
+      "Developed a MATLAB GUI that automatically generates frequency distribution tables and graphical representations, simplifying statistical data analysis.",
   },
   {
     id: 7,
@@ -215,15 +273,25 @@ export const projects = [
     cas: [
       {
         id: 1,
-        challenge: "I am challenged with",
-        solution: "This is my solution",
+        challenge: "Automating quiz checking",
+        solution:
+          "Implemented JavaScript and Python logic to compare answers and calculate scores automatically.",
       },
       {
         id: 2,
-        challenge: "I am challenged with",
-        solution: "This is my solution",
+        challenge: "Managing the desktop interface",
+        solution:
+          "Used Tkinter to organize the application's controls and result displays.",
+      },
+      {
+        id: 3,
+        challenge: "Making the system easy to understand",
+        solution:
+          "Created web-based documentation explaining the application's functions and usage.",
       },
     ],
+    outcome:
+      "Developed a desktop application that helps teachers efficiently check and record students' quiz results while providing supporting web documentation for the system.",
   },
   {
     id: 8,
@@ -250,13 +318,4 @@ export const projects = [
       },
     ],
   },
-  // {
-  //   id: 9,
-  //   title:,
-  //   description:,
-  //   category:,
-  //   image:,
-  //   tech: [''],
-  //   github: '',
-  // },
 ];

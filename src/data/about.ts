@@ -7,9 +7,6 @@ import {
   Music,
   Piano,
 } from "lucide-react";
-import personalWebsite from "../assets/personal_website.png";
-import traffic from "../assets/traffic_lights.png";
-import check from "../assets/checkme.png";
 import guitar from "../assets/carousel/musician/guitarist/guitar.jpg";
 import guitar2 from "../assets/carousel/musician/guitarist/guitar2.jpg";
 import guitar4 from "../assets/carousel/musician/guitarist/guitar4.jpg";
@@ -27,7 +24,7 @@ import band3 from "../assets/carousel/musician/band/band3.png";
 import violin from "../assets/carousel/musician/violinist/violin.jpg";
 import chess from "../assets/carousel/chess/chess.jpg";
 import chess2 from "../assets/carousel/chess/chess2.jpg";
-
+import chess3 from "../assets/carousel/chess/chess3.jpg";
 import cube from "../assets/carousel/cube/cube.jpg";
 
 export const about = {
@@ -179,7 +176,8 @@ export const about = {
           topic: "Chess",
           images: [
             { id: 1, image: chess },
-            { id: 1, image: chess2 },
+            { id: 2, image: chess3 },
+            { id: 3, image: chess2 },
           ],
           description:
             "I have been playing chess since I was very young, having been introduced to the game by my mom and my uncle at an early age. With my mother also being a **chess coach and school teacher representative**, I was exposed to chess tournaments from a young age and developed a strong passion for the game.\n\nDuring my elementary years, I became the **chess champion from Grade 4 to Grade 6**. I later became a **finalist during my junior high school years** and eventually became the **chess champion during Senior High School**.\n\nMy favorite opening is the **Queen's Gambit**, which I have enjoyed playing even before *The Queen's Gambit* series became popular. I particularly appreciate its **elegance, safe positioning, and strategic approach to controlling the center** of the board. Rather than relying solely on aggressive attacks, I enjoy playing patiently, **gradually building an advantage and defeating my opponent through careful positioning and strategy**.",

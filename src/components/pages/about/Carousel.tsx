@@ -10,7 +10,7 @@ type CarouselProps = {
   images: CarouselImage[];
 };
 
-const NAVSIZE = 40;
+const NAVSIZE = 50;
 
 function Carousel({ images }: CarouselProps) {
   const [currentImage, setCurrentImage] = useState(0);
@@ -36,14 +36,14 @@ function Carousel({ images }: CarouselProps) {
       {images.length > 1 && (
         <>
           <button
-            className="absolute top-1/2 left-0 text-[#1d3557] hover:text-[#457b9d] cursor-pointer disabled:text-gray-500 disabled:hover:text-gray-500 disabled:cursor-auto"
+            className="absolute top-1/2 left-0 hover:text-[#a8dadc] dark:hover:text-[#457b9d] text-[#457b9d] dark:text-[#a8dadc] cursor-pointer disabled:text-gray-500 disabled:hover:text-gray-500 disabled:cursor-auto"
             onClick={() => setCurrentImage((prev) => prev - 1)}
             disabled={currentImage === 0}
           >
             <ChevronLeft size={NAVSIZE} />
           </button>
           <button
-            className="absolute top-1/2 right-0 text-[#1d3557] hover:text-[#457b9d] cursor-pointer disabled:text-gray-500 disabled:hover:text-gray-500 disabled:cursor-auto"
+            className="absolute top-1/2 right-0 hover:text-[#a8dadc] dark:hover:text-[#457b9d] text-[#457b9d] dark:text-[#a8dadc] cursor-pointer disabled:text-gray-500 disabled:hover:text-gray-500 disabled:cursor-auto"
             onClick={() => setCurrentImage((prev) => prev + 1)}
             disabled={currentImage === images.length - 1}
           >

@@ -180,7 +180,7 @@ function ProjectDetails() {
         {/* Outcome */}
         <section className="flex flex-col gap-2 bg-white dark:bg-[#212121] border border-gray-300 dark:border-gray-500 p-10">
           <h1 className="font-bold text-3xl">Outcome</h1>
-          <p>Panget mo talaga</p>
+          <p>{project.outcome}</p>
         </section>
       </article>
 
