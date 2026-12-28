@@ -14,21 +14,24 @@ import ExperienceDetails from "./components/pages/experience/ExperienceDetails";
 // RouterProvider + createBrowserRouter
 // BrowserRouter + Routes + Route + Outlet
 
-const router = createBrowserRouter([
-  {
-    path: "/",
-    element: <RootLayout />,
-    children: [
-      { path: "/", index: true, element: <Home /> }, // Change to real element in the future
-      { path: "/about", element: <About /> },
-      { path: "/projects", element: <Projects /> },
-      { path: "/projects/:id", element: <ProjectDetails /> },
-      { path: "/experience", element: <Experience /> },
-      { path: "/experience/:id", element: <ExperienceDetails /> },
-      { path: "/contact", element: <Contact /> },
-    ],
-  },
-]);
+const router = createBrowserRouter(
+  [
+    {
+      path: "/",
+      element: <RootLayout />,
+      children: [
+        { path: "/", index: true, element: <Home /> }, // Change to real element in the future
+        { path: "/about", element: <About /> },
+        { path: "/projects", element: <Projects /> },
+        { path: "/projects/:id", element: <ProjectDetails /> },
+        { path: "/experience", element: <Experience /> },
+        { path: "/experience/:id", element: <ExperienceDetails /> },
+        { path: "/contact", element: <Contact /> },
+      ],
+    },
+  ],
+  { basename: "/professional-website" },
+);
 
 function App() {
   return (
