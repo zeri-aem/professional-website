@@ -21,7 +21,7 @@ type BeyondCardProps = {
   content: Talents[];
 };
 
-function BeyondCard({ id, type, title, content }: BeyondCardProps) {
+function BeyondCard({ title, content }: BeyondCardProps) {
   // If length of a talent is <= 1: Don't do the tabs just a normal setup
   // If length >= 2: Do Tabs
   // In the tab: idx % 2 === 0 (if it is even): we invert the image (maybe left or right I don't know)
