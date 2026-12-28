@@ -33,6 +33,7 @@ function BeyondCard({ title, content }: BeyondCardProps) {
 
   // If the content is just <= 1: render this
   // if (content.length <= 1) {
+  // Not applicable anymore
   return (
     <article className="flex flex-col my-5">
       <h2 className="font-bold text-3xl text-[#457b9d] dark:text-[#a8dadc] mb-5">
