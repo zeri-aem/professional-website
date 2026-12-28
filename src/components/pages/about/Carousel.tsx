@@ -19,12 +19,12 @@ function Carousel({ images }: CarouselProps) {
 
   return (
     <div className="relative">
-      <div className="flex justify-center items-center rounded shadow w-full h-full">
+      <div className="flex justify-center items-center rounded shadow-xl w-full h-full">
         {typeof current.image === "string" ? (
           <img
             src={current.image}
             alt={current.image}
-            className="object-contain w-full h-150"
+            className="object-contain w-full md:h-150"
           />
         ) : (
           <div className="bg-[#e63946] w-full h-full flex justify-center items-center">
