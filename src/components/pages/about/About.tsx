@@ -51,7 +51,7 @@ function About() {
         {/* Education */}
         <section className="flex flex-col gap-5">
           <h1 className="font-bold text-4xl">Education</h1>
-          <div className="flex flex-col ml-10 gap-10">
+          <div className="flex flex-col md:ml-5 gap-10">
             <div className="flex flex-col gap-2">
               <div className="flex flex-col gap-2">
                 <div className="flex flex-wrap gap-3 items-center">
