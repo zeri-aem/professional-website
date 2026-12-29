@@ -18,6 +18,7 @@ export const skills = [
     alt: "Python icon",
     name: "Python",
     technologies: [
+      "FastAPI",
       "TensorFlow",
       "Keras",
       "OpenCV",
