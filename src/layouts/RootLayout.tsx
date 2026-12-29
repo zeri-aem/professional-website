@@ -2,6 +2,7 @@ import Navbar from "../components/common/Navbar";
 import Footer from "../components/common/Footer";
 import { Outlet, useLocation } from "react-router-dom";
 import { useEffect } from "react";
+import ScrollToHash from "../components/common/ScrollToHash";
 
 function RootLayout() {
   const { pathname } = useLocation();
@@ -17,6 +18,7 @@ function RootLayout() {
       </header>
 
       <main className="px-3 md:px-5 lg:px-10 dark:bg-[#212121] dark:text-[#f1faee]">
+        <ScrollToHash />
         <Outlet />
       </main>
 
