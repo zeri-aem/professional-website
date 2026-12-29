@@ -28,7 +28,7 @@ function ProjectCard({ ...project }: ProjectCardProps) {
               {project.year}
             </span>
           </div>
-          <p>{project.description}</p>
+          <p>{project.overview}</p>
         </div>
         <div className="bg-[#1d3557] w-fit p-1 rounded-md">
           <h2 className="text-white">{project.category}</h2>

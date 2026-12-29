@@ -44,7 +44,8 @@ function ExperienceCard({
             {start_date} - {end_date}
           </h3>
         </div>
-        <ul className="flex justify-center items-center">
+        {/* Removing the tech stack to avoid overflow */}
+        {/* <ul className="flex justify-center items-center">
           {techStack.map((tech, idx) => (
             <li key={idx} className="flex items-center">
               <span className="bg-[#1d3557] dark:bg-[#457b9d] text-white p-1 text-sm rounded-sm">
@@ -56,7 +57,7 @@ function ExperienceCard({
               )}
             </li>
           ))}
-        </ul>
+        </ul> */}
       </div>
     </NavLink>
   );

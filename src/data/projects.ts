@@ -1,21 +1,36 @@
-import personalWebsiteImage from "../assets/personal_website.png";
+import professionalWebsite from "../assets/projects/professional/1.png";
+import professionalWebsite2 from "../assets/projects/professional/2.png";
+import professionalWebsite3 from "../assets/projects/professional/3.png";
+import professionalWebsite4 from "../assets/projects/professional/4.png";
+import professionalWebsite5 from "../assets/projects/professional/5.png";
+import littleLemon from "../assets/projects/littlelemon/1.png";
+import littleLemon2 from "../assets/projects/littlelemon/2.png";
+import littleLemon3 from "../assets/projects/littlelemon/3.png";
 import spokenImage from "../assets/spoken.jpg";
 import philiriImage from "../assets/philiri.png";
 import smartCalculatorImage from "../assets/smart_calculator.png";
 import freqTableImage from "../assets/freq_table.png";
 import checkMeImage from "../assets/checkme.png";
 import trafficImage from "../assets/traffic_lights.png";
-import littleImage from "../assets/little_lemon.png";
 
 export const projects = [
   {
     id: 1,
-    title: "Personal Website",
-    description:
+    authors: ["Zeri Aaron E. Malacas"],
+    title: "Professional Website",
+    overview:
       "A personalized website for showcasing my skills, experience, work and providing information about me",
+    description: `A personalized and responsive portfolio website designed to showcase my technical skills, professional experience, projects, 
+      and accomplishments. It provides visitors with an overview of my background, expertise, and work while highlighting my journey 
+      as an aspiring software developer and electronics engineer through a clean, modern, and interactive interface.`,
     category: "Frontend Development",
-    image: personalWebsiteImage,
-    gallery: [personalWebsiteImage, spokenImage, littleImage, trafficImage],
+    image: professionalWebsite,
+    gallery: [
+      professionalWebsite2,
+      professionalWebsite3,
+      professionalWebsite4,
+      professionalWebsite5,
+    ],
     tech: [
       "React",
       "HTML",
@@ -35,7 +50,7 @@ export const projects = [
       "Email Functionality Injected",
       "Modern and Minimalist Sleek Design",
     ],
-    github: "https://github.com/zeriaaron/personal-website",
+    github: "https://github.com/zeri-aem/professional-website",
     year: 2026,
     difficulty: 6,
     cas: [
@@ -59,16 +74,20 @@ export const projects = [
       },
     ],
     outcome:
-      "Developed a responsive personal portfolio that effectively showcases my skills, experience, projects, and contact information through a modern and interactive interface.",
+      "Successfully developed and deployed a responsive, user-friendly portfolio website featuring a modern and interactive interface. The website presents my professional background, technical skills, work experience, and projects while providing visitors with an accessible way to explore my work and get in touch.",
   },
   {
     id: 2,
+    authors: ["Zeri Aaron E. Malacas"],
     title: "Little Lemon Restaurant Website",
-    description:
+    overview:
       "A website dedicated for the completing the project in the Meta Frontend Development Professional Certificate",
+    description: `A website developed as part of the Meta Front-End Developer Professional Certificate, demonstrating my understanding of 
+      modern front-end development concepts and practices. It showcases the skills acquired throughout the program, including 
+      React development, responsive UI design, component-based architecture, and interactive web functionality.`,
     category: "Frontend Development",
-    image: littleImage,
-    gallery: [personalWebsiteImage, spokenImage, freqTableImage],
+    image: littleLemon,
+    gallery: [littleLemon2, littleLemon3],
     tech: [
       "React",
       "Figma",
@@ -81,7 +100,11 @@ export const projects = [
       "Git",
       "GitHub",
     ],
-    features: ["Sabi", "Lets", "Asdasd"],
+    features: [
+      "Responsive User Interface",
+      "Interactive Navigation",
+      "Form Handling and Validation",
+    ],
     github: "https://github.com/zeriaaron/little-lemon-website",
     year: 2025,
     difficulty: 3,
@@ -105,16 +128,25 @@ export const projects = [
       },
     ],
     outcome:
-      "Developed a functional restaurant website that demonstrates responsive UI design, routing, form handling, and state management using modern React development practices.",
+      "Successfully developed a fully functional and responsive restaurant website featuring an intuitive user interface, seamless navigation, and interactive components. Implemented modern React development practices, including client-side routing, form handling, and state management, to deliver a smooth and engaging user experience across different devices.",
   },
   {
     id: 3,
+    authors: [
+      "Zeri Aaron E. Malacas",
+      "Maria Patricia M. Pasco",
+      "Michael L. Marasigan",
+    ],
     title: "Spoken",
-    description:
+    overview:
       "Filipino sign language translator utilizing Computer Vision and Hand Landmark Detection for Deaf and Mute Individuals",
+    description: `A Filipino Sign Language (FSL) Translator developed to help bridge communication barriers between deaf and 
+    hard-of-hearing individuals and non-sign language users. The project utilizes computer vision, hand landmark detection, 
+    and machine learning to recognize and interpret static and dynamic hand gestures, translating them into 
+    readable text to support more accessible and inclusive communication.`,
     category: "Artificial Intelligence",
     image: spokenImage,
-    gallery: [personalWebsiteImage, spokenImage, freqTableImage],
+    gallery: [],
     tech: [
       "Python",
       "MediaPipe",
@@ -124,7 +156,12 @@ export const projects = [
       "OpenCV",
       "Tkinter",
     ],
-    features: ["Sabi", "Lets", "Asdasd"],
+    features: [
+      "Real-Time Hand Gesture Detection",
+      "Static and Dynamic Sign Recognition",
+      "Gesture-to-Text Translation",
+      "Text-to-Speech Conversion",
+    ],
     github: "https://github.com/zeriaaron/Spoken",
     year: 2024,
     difficulty: 1,
@@ -148,18 +185,26 @@ export const projects = [
       },
     ],
     outcome:
-      "Developed a computer vision-based Filipino Sign Language translator capable of detecting hand landmarks and classifying gestures to provide accessible communication assistance.",
+      "Successfully developed a computer vision-based Filipino Sign Language translator that detects hand landmarks and accurately classifies static and dynamic gestures into corresponding text. Integrated machine learning and real-time gesture recognition to provide an accessible communication tool, helping bridge communication gaps between the deaf community and non-sign language users.",
   },
   {
     id: 4,
+    authors: ["Zeri Aaron E. Malacas"],
     title: "Philippine Informal Reading Inventory",
-    description:
+    overview:
       "An app that automates the calculation of students' informal reading inventory in Mamatid Elementary School",
+    description: `An application developed to automate the calculation and assessment of students' Informal Reading Inventory (IRI) 
+      results at Mamatid Elementary School. It streamlines the evaluation process by reducing manual calculations, 
+      improving accuracy, and helping teachers efficiently assess students' reading proficiency and monitor their learning progress.`,
     category: "Data Automation",
     image: philiriImage,
-    gallery: [personalWebsiteImage, spokenImage, freqTableImage],
+    gallery: [],
     tech: ["Excel VBA"],
-    features: ["Sabi", "Lets", "Asdasd"],
+    features: [
+      "Automated Score Calculation",
+      "Reading Proficiency Classification",
+      "Student Assessment Management",
+    ],
     github: "",
     year: 2023,
     difficulty: 5,
@@ -184,18 +229,26 @@ export const projects = [
       },
     ],
     outcome:
-      "Automated the calculation and classification process of students' reading inventory, reducing manual computation and making assessment results faster and more consistent for teachers.",
+      "Successfully developed an automated reading inventory application that streamlines the calculation and classification of students' reading proficiency levels. Reduced manual computation, minimized potential errors, and improved the efficiency and consistency of assessment results, enabling teachers to evaluate student performance more quickly and effectively.",
   },
   {
     id: 5,
+    authors: ["Zeri Aaron E. Malacas"],
     title: "Smart Calculator",
-    description:
+    overview:
       "A smart calculator application that extends its funcionality on an advanced and complex mathematical operations.",
+    description: `A smart calculator application designed to go beyond basic arithmetic by supporting advanced and complex mathematical operations. 
+      It provides a user-friendly interface for performing a wide range of calculations, making mathematical problem-solving more convenient, 
+      efficient, and accessible.`,
     category: "Software Development & Mathematics",
     image: smartCalculatorImage,
-    gallery: [personalWebsiteImage, spokenImage, freqTableImage],
+    gallery: [],
     tech: ["MATLAB"],
-    features: ["Sabi", "Lets", "Asdasd"],
+    features: [
+      "Advanced Mathematical Operations",
+      "Interactive User Interface",
+      "Real-Time Calculation Results",
+    ],
     github: "https://github.com/zeriaaron/Smart-Calculator",
     year: 2022,
     difficulty: 2,
@@ -220,18 +273,26 @@ export const projects = [
       },
     ],
     outcome:
-      "Developed an advanced MATLAB calculator capable of performing complex mathematical operations through a user-friendly application interface.",
+      "Successfully developed an advanced MATLAB-based calculator capable of handling complex mathematical operations through an intuitive graphical user interface. Integrated various computational functions to simplify mathematical problem-solving, improve calculation efficiency, and provide a user-friendly experience for performing advanced computations.",
   },
   {
     id: 6,
+    authors: ["Zeri Aaron E. Malacas"],
     title: "Frequency Distribution Table",
-    description:
+    overview:
       "An app with graphical user interface that provides beautiful views and graphs of the complete information of the chart.",
+    description: `A graphical user interface (GUI) application designed to present comprehensive chart information through visually appealing graphs 
+      and interactive data visualizations. It transforms raw data into clear and organized visual representations, making it easier to explore 
+      trends, interpret information, and gain meaningful insights from the displayed data.`,
     category: "Software Development & Mathematics",
     image: freqTableImage,
-    gallery: [personalWebsiteImage, spokenImage, freqTableImage],
+    gallery: [],
     tech: ["MATLAB"],
-    features: ["Sabi", "Lets", "Asdasd"],
+    features: [
+      "Automated Frequency Distribution",
+      "Graphical Data Visualization",
+      "Interactive GUI",
+    ],
     github: "https://github.com/zeriaaron/Frequency-Distribution-Table-GUI",
     year: 2022,
     difficulty: 7,
@@ -256,17 +317,26 @@ export const projects = [
       },
     ],
     outcome:
-      "Developed a MATLAB GUI that automatically generates frequency distribution tables and graphical representations, simplifying statistical data analysis.",
+      "Successfully developed a MATLAB-based graphical application that automates the generation of frequency distribution tables and corresponding graphical visualizations. Streamlined statistical data analysis by transforming raw datasets into organized tables and meaningful charts, improving data interpretation, reducing manual computation, and making statistical insights easier to understand.",
   },
   {
     id: 7,
+    authors: ["Zeri Aaron E. Malacas"],
     title: "CheckMe!",
-    description: `A desktop application with a website documentation made for teachers to check students' quizzes.`,
+    overview:
+      "A desktop application with a website documentation made for teachers to check students' quizzes.",
+    description: `A desktop application developed to help teachers efficiently manage and evaluate students' quiz results, accompanied by a 
+    dedicated web-based documentation platform. It streamlines the checking process, simplifies score management, and provides 
+    teachers with an accessible reference guide for understanding and utilizing the application's features.`,
     category: "Frontend & Software Development",
     image: checkMeImage,
-    gallery: [personalWebsiteImage, spokenImage, freqTableImage],
+    gallery: [],
     tech: ["HTML", "CSS", "JavaScript", "Tkinter"],
-    features: ["Sabi", "Lets", "Asdasd"],
+    features: [
+      "Automated Quiz Checking",
+      "Score Management and Evaluation",
+      "Web-Based Documentation",
+    ],
     github: "https://github.com/zeriaaron/CheckMe",
     year: 2022,
     difficulty: 8,
@@ -291,31 +361,57 @@ export const projects = [
       },
     ],
     outcome:
-      "Developed a desktop application that helps teachers efficiently check and record students' quiz results while providing supporting web documentation for the system.",
+      "Successfully developed a desktop-based application that streamlines the process of checking, evaluating, and recording students' quiz results. Complemented the application with web-based documentation to guide teachers in using its features and functionalities, improving assessment efficiency, simplifying score management, and providing an accessible reference for system operations.",
   },
   {
     id: 8,
+    authors: ["Zeri Aaron E. Malacas"],
     title: "Traffic Lights Pulo Diezmo Road",
-    description: `A miniature software and hardware development that reflects the Pulo Diezmo Road's traffic lights at Laguna.`,
+    overview:
+      "A miniature software and hardware development that reflects the Pulo Diezmo Road's traffic lights at Laguna.",
+    description: `A miniature traffic light simulation project that integrates software and hardware development to replicate the actual 
+    traffic light system along Pulo Diezmo Road in Laguna. It demonstrates the practical application of electronics, 
+    circuit design, and programming by simulating traffic signal sequences and control mechanisms, showcasing the 
+    integration of hardware components and software logic in a functional model.`,
     category: "Electronics",
     image: trafficImage,
-    gallery: [personalWebsiteImage, spokenImage, freqTableImage],
-    tech: ["Arduino UNO", "7-segment display"],
-    features: ["Sabi", "Lets", "Asdasd"],
+    gallery: [],
+    tech: [
+      "Arduino UNO",
+      "7-segment display",
+      "Resistor",
+      "Integrated Circuit",
+      "LED",
+    ],
+    features: [
+      "Traffic Signal Simulation",
+      "Hardware and Circuit Integration",
+      "Programmed Control Logic",
+    ],
     github: "",
     year: 2023,
     difficulty: 4,
     cas: [
       {
         id: 1,
-        challenge: "I am challenged with",
-        solution: "This is my solution",
+        challenge: "Replicating real-world traffic signal sequences and timing",
+        solution:
+          "Developed programmed control logic to simulate accurate traffic light sequences and timed transitions.",
       },
       {
         id: 2,
-        challenge: "I am challenged with",
-        solution: "This is my solution",
+        challenge: "Integrating electronic components with software control",
+        solution:
+          "Designed and assembled the circuitry, connecting hardware components to the programmed controller.",
+      },
+      {
+        id: 3,
+        challenge: "Ensuring reliable system operation",
+        solution:
+          "Tested and refined the hardware connections and control logic for consistent and synchronized traffic signal behavior.",
       },
     ],
+    outcome:
+      "Successfully developed a functional miniature traffic light simulation that replicates the traffic signal operations along Pulo Diezmo Road in Laguna. Integrated hardware components, circuit design, and programmed control logic to simulate traffic light sequences and demonstrate the practical application of electronics engineering, embedded systems, and hardware-software integration.",
   },
 ];

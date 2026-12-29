@@ -6,7 +6,9 @@ export type casObject = {
 
 export type Project = {
   id: number;
+  authors: string[];
   title: string;
+  overview: string;
   description: string;
   category: string;
   image: string;
@@ -19,5 +21,12 @@ export type Project = {
 
 export type ProjectCardProps = Pick<
   Project,
-  "id" | "title" | "description" | "year" | "category" | "image"
+  | "id"
+  | "authors"
+  | "title"
+  | "overview"
+  | "description"
+  | "year"
+  | "category"
+  | "image"
 >;

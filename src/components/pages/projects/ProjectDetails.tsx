@@ -11,6 +11,8 @@ function ProjectDetails() {
 
   const project = projects.find((project) => project.id === Number(id));
 
+  const galleryLength = project?.gallery?.length ?? 0;
+
   if (!project)
     return (
       <div className="flex flex-col gap-5 mt-5">
@@ -62,7 +64,7 @@ function ProjectDetails() {
                   <h2 className="text-white">{project.category}</h2>
                 </div>
                 <h1 className="font-bold text-4xl">{project.title}</h1>
-                <h1 className="font-bold text-3xl">Overview</h1>
+                <h1 className="font-bold text-3xl">Description</h1>
                 <p>{project.description}</p>
               </div>
 
@@ -73,12 +75,18 @@ function ProjectDetails() {
               <div className="flex flex-1 flex-col p-5 gap-5 border-t border-gray-300 md:border-0">
                 {/* Author */}
                 <div>
-                  <h2 className="font-bold text-sm opacity-70">Author</h2>
-                  <span className="text-sm">Zeri Aaron E. Malacas</span>
+                  <h2 className="font-bold text-sm opacity-70">Author/s</h2>
+                  <div className="flex flex-col">
+                    {project.authors.map((author, idx) => (
+                      <span key={idx} className="text-sm">
+                        {author}
+                      </span>
+                    ))}
+                  </div>
                 </div>
                 {/* Year */}
                 <div>
-                  <h2 className="font-bold text-sm opacity-70">Year</h2>
+                  <h2 className="font-bold text-sm opacity-70">Year Created</h2>
                   <span className="text-sm">{project.year}</span>
                 </div>
                 {/* Technologies Used */}
@@ -107,19 +115,23 @@ function ProjectDetails() {
           {/* Right Panel */}
           <section className="flex flex-2 flex-col h-full bg-white justify-start border border-gray-300 dark:border-gray-500 p-3 gap-2 dark:bg-[#212121]">
             {/* Gallery */}
-            <h2 className="font-bold text-2xl">Gallery</h2>
-            <div className="grid md:grid-cols-2 grid-rows-2 gap-2 flex-1">
-              {project.gallery.map((img, idx) => (
-                <img
-                  key={idx}
-                  src={img}
-                  alt="Image"
-                  className={`w-full aspect-video md:h-full object-cover hover:scale-102 transition-transform duration-300 ${idx === 2 && project.gallery.length === 3 ? "row-span-2 col-start-1 row-start-1" : ""}`}
-                />
-              ))}
-            </div>
+            {galleryLength > 0 && (
+              <>
+                <h2 className="font-bold text-2xl">Gallery</h2>
+                <div className="grid md:grid-cols-2 grid-rows-2 gap-2 flex-1">
+                  {project.gallery.map((img, idx) => (
+                    <img
+                      key={idx}
+                      src={img}
+                      alt="Image"
+                      className={`w-full aspect-video md:h-full object-cover hover:scale-102 transition-transform duration-300 ${idx === 2 && project.gallery.length === 3 ? "row-span-2 col-start-1 row-start-1" : ""}`}
+                    />
+                  ))}
+                </div>
 
-            <hr className="border-gray-300 dark:border-gray-500 -mx-3" />
+                <hr className="border-gray-300 dark:border-gray-500 -mx-3" />
+              </>
+            )}
 
             {/* Features */}
             <h2 className="font-bold text-2xl">Features</h2>
