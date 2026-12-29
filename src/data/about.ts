@@ -5,7 +5,6 @@ import {
   BrainCog,
   Building2,
   Music,
-  Piano,
   CodeXml,
 } from "lucide-react";
 import guitar from "../assets/carousel/musician/guitarist/guitar.jpg";
