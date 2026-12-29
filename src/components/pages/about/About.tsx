@@ -130,7 +130,10 @@ function About() {
           </div>
         </section>
 
-        <hr className="border border-gray-300 dark:border-gray-700" />
+        <hr
+          id="skills"
+          className="border border-gray-300 dark:border-gray-700"
+        />
 
         {/* Technologies I Use */}
         <section className="flex flex-col gap-5">
