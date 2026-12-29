@@ -1,4 +1,5 @@
 import { skills } from "../../../data/skills";
+import Button from "../../common/Button";
 import SkillsCard from "../../common/SkillsCard";
 
 function SkillsPreview() {
@@ -14,6 +15,9 @@ function SkillsPreview() {
           <SkillsCard key={skill.id} {...skill} />
         ))}
       </div>
+      <Button to="/about#skills" elem="nav">
+        See more...
+      </Button>
     </section>
   );
 }
