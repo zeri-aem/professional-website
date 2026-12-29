@@ -20,7 +20,7 @@ const router = createBrowserRouter(
       path: "/",
       element: <RootLayout />,
       children: [
-        { path: "/", index: true, element: <Home /> }, // Change to real element in the future
+        { index: true, element: <Home /> }, // Change to real element in the future
         { path: "/about", element: <About /> },
         { path: "/projects", element: <Projects /> },
         { path: "/projects/:id", element: <ProjectDetails /> },
@@ -30,7 +30,7 @@ const router = createBrowserRouter(
       ],
     },
   ],
-  { basename: "/professional-website" },
+  { basename: "/professional-website/" },
 );
 
 function App() {
